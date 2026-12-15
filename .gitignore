@@ -1,0 +1,51 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Cache e compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Logs, relatórios e evidências de execução
+reports/
+screenshots/
+logs/
+*.log
+*.output
+*.html
+*.xml
+*.json
+*.mp4
+*.png
+
+# Behave
+.behave_temp/
+behave_results/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Drivers locais (caso baixados manualmente)
+chromedriver.exe
+geckodriver.exe
+msedgedriver.exe
